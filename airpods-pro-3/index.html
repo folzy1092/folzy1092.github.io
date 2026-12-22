@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AirPods Pro 3 · Анатомия правого A3063</title>
+<meta name="description" content="Интерактивная разборка правого AirPods Pro 3 с восемью узлами, ссылками на снимки и томографию.">
+<meta name="theme-color" content="#101416"><link rel="stylesheet" href="style.css">
+</head><body>
+<a class="skip" href="#evidence">К материалам разборок</a>
+<header><div class="top wrap"><a href="#top" class="brand"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#204036"/><path d="M7 17h4l3-7 4 12 3-5h4" fill="none" stroke="#9ef5ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> AirPods / Анатомия</a><nav aria-label="Разделы"><a href="#model">3D</a><a href="#evidence">Снимки</a><a href="#circuit">Сигналы</a></nav></div></header>
+<main id="top">
+<section class="hero wrap"><div class="eyebrow"><span class="dot"></span> Правый наушник · A3063</div><h1>Что внутри<br><span>AirPods Pro 3</span></h1><p>Прокрути, чтобы разнести корпус по слоям. Вращай модель, приближай плату и сравнивай ее с фотографиями в первоисточниках.</p><div class="hero-links"><a class="primary" href="#model">Открыть разборку</a><a class="textlink" href="#evidence">Сравнить с разборками</a></div></section>
+<div class="wrap story" id="model">
+ <div class="stage">
+  <div class="stage-head"><span class="tag">3D реконструкция · не заводская CAD</span><div class="stage-actions"><button class="soft" type="button" id="xray" aria-pressed="false">Прозрачный корпус</button><button class="soft" type="button" id="expand" aria-pressed="false">Развернуть</button></div></div>
+  <div id="view" aria-label="Интерактивная модель правого AirPods Pro 3"><div class="loading" id="modelState">Загрузка 3D модели…</div></div>
+  <div class="stage-controls">
+   <div class="scale"><label for="explode">Разнести детали</label><input id="explode" type="range" min="0" max="100" value="0"><output id="percent" for="explode">0%</output></div>
+   <div class="tools" aria-label="Управление камерой"><button class="soft" type="button" id="minus" aria-label="Отдалить">−</button><button class="soft" type="button" id="plus" aria-label="Приблизить">+</button><button class="soft" type="button" id="reset">Сброс камеры</button></div>
+  </div>
+  <div class="stage-selection"><label class="sr" for="select-part">Фокус на детали</label><select id="select-part"></select><strong id="active-part" class="sr">Корпус</strong><a id="active-read" href="#part-shell">Описание детали</a></div>
+  <p class="gesture">Один палец или мышь: поворот. Щипок, Ctrl + колесо или +/−: масштаб. Вернись к прокрутке кнопкой «Авто».</p>
+ </div>
+ <div class="narrative">
+  <div class="labels"><b>Разрез по узлам</b><button class="soft" id="auto" type="button" aria-pressed="true">Авто</button></div>
+  <div class="jump" id="partButtons" aria-label="Выбрать деталь"></div>
+  <div id="steps"></div>
+ </div>
+</div>
+<section class="section wrap" id="evidence"><div class="eyebrow">Фотографии и томография</div><h2>Настоящие детали, не рендер</h2><p class="intro">Снимки подтверждают состав и компоновку. В источниках обращай внимание на модель: документы A3063 и разборка другого регионального варианта не подменяют друг друга.</p><div class="source-panel exact-fcc"><div><div class="eyebrow">Именно правый A3063</div><b>Две фотографии внутреннего узла со шкалой</b><p>В заявке Apple указаны модель и фотографии правого наушника. Два ракурса показывают общий узел, а не микроскопическую разводку платы.</p></div><a class="primary" href="https://fccid.io/BCG-A3063/Internal-Photos/Internal-Photographs-8575669" target="_blank" rel="noopener noreferrer">Открыть документ A3063</a></div><div class="plates refs-cards" aria-label="Фотографии и томограммы у авторов">
+<article class="ref-card"><div class="eyebrow">iFixit · физическая разборка</div><h3>Как соединены головка и ножка</h3><p>На снимках разобранного наушника виден гибкий шлейф. В публикации не указана сторона снятого экземпляра.</p><a class="textlink" href="https://www.ifixit.com/News/113507/airpods-pro-3-teardown-still-a-tragedy" target="_blank" rel="noopener noreferrer">Фото у iFixit</a></article>
+<article class="ref-card"><div class="eyebrow">Lumafield · томография</div><h3>Аккумулятор и электроника ножки</h3><p>Срезы КТ показывают форму батареи и расположение модулей. Сравнение поколений не является электрической схемой.</p><a class="textlink" href="https://www.lumafield.com/first-article/posts/ct-teardown-airpods-pro-3rd-generation" target="_blank" rel="noopener noreferrer">Срезы у Lumafield</a></article>
+<article class="ref-card"><div class="eyebrow">52audio · макрофото A3065</div><h3>Микрофоны, сетки и драйвер</h3><p>Региональный образец A3065 помогает различить узлы. Его снимки не подтверждают точное устройство платы правого A3063.</p><a class="textlink" href="https://www.52audio.com/archives/254569.html" target="_blank" rel="noopener noreferrer">Макрофото у 52audio</a></article></div><div class="source-panel"><div><b>Настоящий 3D-скан AirPods Pro 3</b><p>Во внешнем просмотрщике Voyager можно покрутить КТ и посмотреть срезы. Это скан отдельного экземпляра. Если просмотрщик не загрузится, открой <a href="https://www.ifixit.com/News/113507/airpods-pro-3-teardown-still-a-tragedy" target="_blank" rel="noopener noreferrer">разборку iFixit с тем же просмотрщиком</a> или <a href="https://www.lumafield.com/first-article/posts/ct-teardown-airpods-pro-3rd-generation" target="_blank" rel="noopener noreferrer">исследование Lumafield со снимками</a>. Для доступа к полному разрешению Lumafield предлагает бесплатный аккаунт.</p></div><a class="primary" href="https://voyager.lumafield.com/project/6fdbc25b-58c9-4da2-b423-9f57d3fe11cd?embed=true" target="_blank" rel="noopener noreferrer">Открыть реальный КТ в 3D</a></div></section>
+<section class="section wrap" id="circuit"><div class="eyebrow">Плата и сигналы</div><h2>Что можно подтвердить по плате</h2><p class="intro">В заявке A3063 есть опубликованные внутренние фотографии. Для принципиальной схемы и блок-схемы доступны только записи о документах, а не содержимое. Поэтому ниже функциональная карта, не разводка дорожек и не распиновка.</p>
+<div class="signal" aria-label="Функциональная карта"><div><b>Внешняя сетка</b><span>Акустический вход к наружному микрофону</span></div><div><b>Внутренний микрофон</b><span>Следит за звуком со стороны уха</span></div><div><b>H2 и электроника</b><span>Обработка и управление воспроизведением</span></div><div><b>Драйвер</b><span>Диафрагма и магнитный узел создают звук</span></div></div>
+<a class="textlink" href="https://fccid.io/BCG-A3063/Internal-Photos/Internal-Photographs-8575669" target="_blank" rel="noopener noreferrer">Карточка документов FCC A3063</a></section>
+
+<section class="section wrap references"><div class="eyebrow">Источники</div><h2>Откуда взяты детали</h2><ul><li><a href="https://www.apple.com/airpods-pro/specs/" target="_blank" rel="noopener noreferrer">Apple · размеры, датчики и аудио</a></li><li><a href="https://fccid.io/BCG-A3063/Internal-Photos/Internal-Photographs-8575669" target="_blank" rel="noopener noreferrer">Apple / FCC · фото правого A3063</a></li><li><a href="https://www.lumafield.com/first-article/posts/ct-teardown-airpods-pro-3rd-generation" target="_blank" rel="noopener noreferrer">Lumafield · индустриальная КТ Pro 3</a></li><li><a href="https://www.ifixit.com/News/113507/airpods-pro-3-teardown-still-a-tragedy" target="_blank" rel="noopener noreferrer">iFixit · физическая разборка</a></li><li><a href="https://www.52audio.com/archives/254569.html" target="_blank" rel="noopener noreferrer">52audio · макрофото региональной версии A3065</a></li></ul></section>
+</main><footer><div class="wrap">AirPods Pro 3 · Независимая визуализация, не сервисный документ Apple.</div></footer>
+
+<script type="module" src="app.js"></script>
+</body></html>
